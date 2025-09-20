@@ -1,4 +1,4 @@
-# go_moon
+# football_fanatic
 
 A new Flutter project.
 
